@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>
+window.VIRADA_EM=Date.parse('2026-12-16T03:00:00Z');
+window.OFERTA_CHEIA='dc6f399f';
+if(Date.now()>=window.VIRADA_EM) document.documentElement.classList.add('cheio');
+</script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -12,7 +17,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <title>Formação Expand · TCC na Primeira Infância</title>
 <meta name="description" content="Tenha mais segurança atendendo TCC na infância, da avaliação à intervenção. Formação Expand, com Maihana Fonseca.">
-<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap">
@@ -70,6 +74,9 @@ section{padding-block:clamp(64px,9vw,112px)}
 /* aviso de rascunho */
 .condbar{display:block;background:var(--orange);color:#fff;text-align:center;text-decoration:none;font-size:15px;padding:11px 16px;text-wrap:balance;font-weight:600}
 .condbar b{font-weight:700}
+.so-cheio{display:none}
+.cheio .so-cheio{display:inline}
+.cheio .so-cond,.cheio .condbar,.cheio .cond{display:none}
 .cond{display:block;width:fit-content;margin:22px auto 0;background:#FDF0E1;color:#9A4F00;border-radius:999px;padding:8px 16px;font-size:15px;font-weight:600;text-align:center;text-wrap:balance}
 
 /* topo */
@@ -580,8 +587,8 @@ footer{background:var(--navy-deep);color:#8FA6B6;font-size:14px;text-align:cente
       <p class="cond">Condição da Imersão: R$&nbsp;200&nbsp;de&nbsp;desconto até terça&#8209;feira,&nbsp;15/12, às&nbsp;23h59</p>
       <div class="price">
         <p class="from">De <s>R$&nbsp;4.779</s> por</p>
-        <p class="installments"><small>12x de</small> R$ 174,92</p>
-        <p class="cash">ou R$ 2.099 à vista</p>
+        <p class="installments"><small>12x de</small> <span class="so-cond">R$ 174,92</span><span class="so-cheio">R$ 191,59</span></p>
+        <p class="cash">ou <span class="so-cond">R$ 2.099</span><span class="so-cheio">R$ 2.299</span> à vista</p>
       </div>
       <a class="btn" href="https://pay.hotmart.com/U89546854V?off=898c4t4v&amp;checkoutMode=10" data-checkout="https://pay.hotmart.com/U89546854V?off=898c4t4v&amp;checkoutMode=10">Quero entrar na Formação&nbsp;Expand</a>
       <p class="offer-meta">Pagamento seguro pela Hotmart · Garantia&nbsp;de&nbsp;7&nbsp;dias · Acesso imediato</p>
@@ -656,6 +663,15 @@ footer{background:var(--navy-deep);color:#8FA6B6;font-size:14px;text-align:cente
   function upd(){s.classList.toggle('show',heroOut&&!offerIn)}
   new IntersectionObserver(function(e){heroOut=!e[0].isIntersecting;upd()}).observe(hero);
   new IntersectionObserver(function(e){offerIn=e[0].isIntersecting;upd()}).observe(offer);
+})();
+</script>
+<script>
+(function(){
+  if(Date.now()<window.VIRADA_EM || !window.OFERTA_CHEIA) return;
+  document.querySelectorAll('a[data-checkout]').forEach(function(a){
+    var u=new URL(a.getAttribute('data-checkout')); u.searchParams.set('off',window.OFERTA_CHEIA);
+    a.setAttribute('data-checkout',u.toString()); a.href=u.toString();
+  });
 })();
 </script>
 <script>
