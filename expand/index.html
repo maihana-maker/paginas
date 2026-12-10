@@ -667,11 +667,25 @@ footer{background:var(--navy-deep);color:#8FA6B6;font-size:14px;text-align:cente
 </script>
 <script>
 (function(){
-  if(Date.now()<window.VIRADA_EM || !window.OFERTA_CHEIA) return;
-  document.querySelectorAll('a[data-checkout]').forEach(function(a){
-    var u=new URL(a.getAttribute('data-checkout')); u.searchParams.set('off',window.OFERTA_CHEIA);
-    a.setAttribute('data-checkout',u.toString()); a.href=u.toString();
-  });
+  var V=window.VIRADA_EM, O=window.OFERTA_CHEIA;
+  function troca(u){return u&&u.replace(/([?&]off=)[^&]*/,'$1'+O);}
+  function virada(){
+    if(!O || Date.now()<V) return false;
+    document.documentElement.classList.add('cheio');
+    var l=document.querySelectorAll('a[data-checkout]');
+    for(var i=0;i<l.length;i++){
+      l[i].setAttribute('data-checkout',troca(l[i].getAttribute('data-checkout')));
+      l[i].setAttribute('href',troca(l[i].getAttribute('href')));
+    }
+    return true;
+  }
+  window.viradaExpand=virada;
+  if(virada()) return;
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[data-checkout]'); if(a) virada();
+  },true);
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) virada(); });
+  var falta=V-Date.now(); if(falta<864e5) setTimeout(virada,falta+500);
 })();
 </script>
 <script>
