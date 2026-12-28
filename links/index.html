@@ -140,16 +140,18 @@ footer{margin-top:28px;background:var(--navy);color:#C9D8E3;text-align:center;fo
 <footer>Instituto Maihana Fonseca · CRP 17/2070</footer>
 <script>
 /* UTM de bio em cada card: utm_source=instagram, utm_medium=bio, utm_campaign = produto.
-   Se a visita já chegou com utm_source (ex.: link em outro canal), ela é respeitada. */
+   Se a visita já chegou com UTMs (ex.: link em outro canal), elas são respeitadas e repassadas. */
 (function(){
   var q=new URLSearchParams(location.search);
-  var src=q.get('utm_source')||'instagram', med=q.get('utm_medium')||'bio';
+  var src=q.get('utm_source')||'instagram', med=q.get('utm_medium')||'bio',
+      camp=q.get('utm_campaign'), cont=q.get('utm_content'), term=q.get('utm_term');
   document.querySelectorAll('a[data-utm]').forEach(function(a){
     var u=new URL(a.getAttribute('href'));
     u.searchParams.set('utm_source',src);
     u.searchParams.set('utm_medium',med);
-    u.searchParams.set('utm_campaign',a.getAttribute('data-utm'));
-    u.searchParams.set('utm_content','links');
+    u.searchParams.set('utm_campaign',camp||a.getAttribute('data-utm'));
+    u.searchParams.set('utm_content',cont||'links');
+    if(term) u.searchParams.set('utm_term',term);
     a.href=u.toString();
   });
 })();
