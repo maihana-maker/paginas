@@ -10,11 +10,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-KNZ2WZ3F');</script>
 <!-- End Google Tag Manager -->
-<title>Avaliação inicial na TCC na Infância · Guia prático</title>
-<meta name="description" content="Um guia prático para conduzir a avaliação inicial na TCC com crianças: da primeira sessão com os cuidadores ao compartilhamento do raciocínio clínico. Por Maihana Fonseca.">
-<meta property="og:title" content="Avaliação inicial na TCC na Infância · Guia prático">
-<meta property="og:description" content="Da primeira sessão com os cuidadores ao compartilhamento do raciocínio clínico. Por Maihana Fonseca.">
-<meta property="og:image" content="https://paginas.maihanafonseca.com.br/guia/img/og.jpg">
+<title>Guias TCC na Infância · Avaliação inicial e Conceitualização cognitiva</title>
+<meta name="description" content="Dois guias práticos para a TCC com crianças: a avaliação inicial, da primeira sessão com os cuidadores ao compartilhamento do raciocínio clínico, e a conceitualização cognitiva do caso. Por Maihana Fonseca.">
+<meta property="og:title" content="Guias TCC na Infância · Avaliação inicial e Conceitualização cognitiva">
+<meta property="og:description" content="Da primeira sessão com os cuidadores à conceitualização do caso. Dois guias em PDF, por Maihana Fonseca.">
+<meta property="og:image" content="https://paginas.maihanafonseca.com.br/guia/img/og-combo.jpg">
 <meta property="og:url" content="https://paginas.maihanafonseca.com.br/guia/">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,7 +56,14 @@ h2{font-size:clamp(30px,4vw,44px)}
 .hero .lead{color:#DCE7E2}
 .facts{display:flex;flex-wrap:wrap;gap:8px}
 .facts span{font-size:14px;font-weight:600;color:var(--on-pine);background:rgba(255,255,255,.1);padding:6px 14px;border-radius:999px}
-.cover{justify-self:center;width:min(100%,340px);border-radius:14px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08);transform:rotate(2deg)}
+.covers{justify-self:center;position:relative;width:min(100%,460px);aspect-ratio:1/.98}
+.cover{position:absolute;width:47%;border-radius:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08)}
+.cover.c1{left:2%;top:7%;transform:rotate(-4deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.55),0 0 0 1.5px rgba(245,235,211,.35)}
+.cover.c2{right:2%;top:3%;transform:rotate(3deg)}
+.guide-label{display:flex;align-items:baseline;gap:12px;margin-top:48px}
+.guide-label b{font-family:inherit;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#8C5A0A;white-space:nowrap;flex-shrink:0;font-variant-numeric:lining-nums}
+.guide-label h3{font-size:clamp(22px,2.6vw,28px);color:var(--pine)}
+.guide-label + .chapters{margin-top:20px}
 
 /* cena */
 .scene{background:var(--paper)}
@@ -140,8 +147,9 @@ details p{padding-bottom:22px;color:var(--muted)}
 footer{padding-block:32px;font-size:14px;color:var(--muted);text-align:center}
 
 @media (max-width:860px){
+  .guide-label{flex-direction:column;gap:4px}
   .hero-grid,.who-grid,.ticket,.chapters{grid-template-columns:1fr}
-  .cover{width:min(78%,300px);margin-top:8px}
+  .covers{width:min(92%,360px);margin-top:8px}
   .pages{grid-template-columns:repeat(3,minmax(200px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
   .pages figure{scroll-snap-align:start}
   .ticket-price{border-left:0;border-top:2px dashed #E3CB95}
@@ -161,14 +169,17 @@ footer{padding-block:32px;font-size:14px;color:var(--muted);text-align:center}
   <div class="wrap hero-grid">
     <div class="stack-lg">
       <div class="stack">
-        <p class="eyebrow">Guia prático · TCC na infância</p>
-        <h1>Avaliação inicial na TCC na <em>Infância</em></h1>
-        <p class="lead">Para psicólogas: da primeira sessão com os cuidadores ao compartilhamento do raciocínio clínico. Um caminho para chegar à conceitualização do caso com as informações certas nas mãos.</p>
+        <p class="eyebrow">Dois guias práticos · TCC na infância</p>
+        <h1>Da avaliação inicial à <em>conceitualização</em> do caso</h1>
+        <p class="lead">Para psicólogas que atendem crianças. O primeiro guia organiza a avaliação inicial, da primeira sessão com os cuidadores ao compartilhamento do raciocínio clínico. O segundo mostra como transformar essas informações na conceitualização cognitiva, o GPS que orienta cada escolha da sessão.</p>
       </div>
-      <div class="facts"><span>PDF para celular e para imprimir</span><span>Acesso imediato</span><span>Roteiro de entrevista em 10 blocos</span></div>
-      <div><a class="btn" href="#comprar">Quero avaliar com segurança</a></div>
+      <div class="facts"><span>2 guias em PDF</span><span>Versões para celular e para imprimir</span><span>Acesso imediato</span></div>
+      <div><a class="btn" href="#comprar">Quero o caminho completo do caso</a></div>
     </div>
-    <img class="cover" src="img/pagina-01.jpg" alt="Capa do guia Avaliação inicial na TCC na Infância, com a foto de Maihana Fonseca" width="720" height="1280">
+    <div class="covers">
+      <img class="cover c1" src="img/pagina-01.jpg" alt="Capa do guia Avaliação inicial na TCC na Infância" width="720" height="1280">
+      <img class="cover c2" src="img/conc-01.jpg" alt="Capa do guia Desvendando a conceitualização cognitiva na TCC com crianças" width="720" height="1280">
+    </div>
   </div>
 </header>
 
@@ -188,7 +199,8 @@ footer{padding-block:32px;font-size:14px;color:var(--muted);text-align:center}
           <li><b>4</b>A sessão acontece</li>
           <li class="last"><b>5</b>Na semana seguinte, a&nbsp;dúvida volta</li>
         </ol>
-        <p>Não é falta de compromisso com o caso. O ponto de partida está invertido: sem uma avaliação inicial estruturada, as informações chegam dispersas e precisam ser reconstruídas de memória na hora de planejar. A mãe relatou crises noturnas, a criança trocou de escola, o pai viaja com frequência, e você não sabe como organizar tudo isso.</p>
+        <p>O ponto de partida está invertido: sem uma avaliação inicial estruturada, as informações chegam dispersas e precisam ser reconstruídas de memória na hora de planejar. A mãe relatou crises noturnas, a criança trocou de escola, o pai viaja com frequência, e você não sabe como organizar tudo isso.</p>
+        <p>E, mesmo com as informações em mãos, falta o passo seguinte: juntar tudo numa conceitualização que explique o caso e diga qual recurso escolher. Os dois guias cobrem esse caminho, na ordem em que ele acontece.</p>
         <p class="quote">Uma boa avaliação inicial não é a que tem mais perguntas. É a que tem perguntas que servem a um&nbsp;propósito.</p>
       </div>
     </div>
@@ -198,9 +210,10 @@ footer{padding-block:32px;font-size:14px;color:var(--muted);text-align:center}
     <div class="wrap">
       <div class="narrow stack">
         <p class="eyebrow">O que tem dentro</p>
-        <h2>Dez capítulos, na ordem em que a avaliação acontece</h2>
-        <p class="lead">A conceitualização deixa de ser um documento a preencher e passa a ser o GPS do caso.</p>
+        <h2>Dois guias, na ordem em que o caso acontece</h2>
+        <p class="lead">Primeiro você reúne as informações certas. Depois, organiza essas informações num raciocínio que orienta a sessão.</p>
       </div>
+      <div class="guide-label"><b>Guia 1</b><h3>Avaliação inicial na TCC na Infância</h3></div>
       <ol class="chapters">
         <li><b>01</b><div><h3>O ponto de partida</h3><p>O ciclo da insegurança e por que ele se repete.</p></div></li>
         <li><b>02</b><div><h3>Conceitualização cognitiva</h3><p>Hipótese, não verdade escrita em pedra. E por que compartilhar com os pais.</p></div></li>
@@ -213,7 +226,16 @@ footer{padding-block:32px;font-size:14px;color:var(--muted);text-align:center}
         <li><b>09</b><div><h3>Próximos passos da avaliação</h3><p>O que não pode faltar antes de começar a preencher a&nbsp;conceitualização.</p></div></li>
         <li><b>10</b><div><h3>Compartilhando o&nbsp;raciocínio clínico</h3><p>Como devolver as hipóteses à família e preparar a meta e o plano de tratamento.</p></div></li>
       </ol>
-      <div style="margin-top:40px"><a class="btn" href="#comprar">Quero os dez capítulos</a></div>
+      <div class="guide-label"><b>Guia 2</b><h3>Desvendando a conceitualização cognitiva na TCC com crianças</h3></div>
+      <ol class="chapters">
+        <li><b>01</b><div><h3>O primeiro passo</h3><p>Por que a conceitualização vem antes da técnica, e o que se perde com a maleta de truques.</p></div></li>
+        <li><b>02</b><div><h3>Coerência entre os componentes</h3><p>Um instrumento vivo, atualizado a cada informação nova, com hipóteses que podem ser revistas.</p></div></li>
+        <li><b>03</b><div><h3>O raciocínio clínico como GPS</h3><p>O roteiro que orienta cada decisão: o que investigar, qual recurso escolher e como adaptá-lo.</p></div></li>
+        <li><b>04</b><div><h3>O roteiro, item a item</h3><p>Metas, anamnese, funções, análise funcional, conceitualização da criança e dos cuidadores.</p></div></li>
+        <li><b>05</b><div><h3>Como acessar cada informação</h3><p>Por onde cada dado do roteiro entra: anamnese, sessão com a criança e conversa com os cuidadores.</p></div></li>
+        <li><b>06</b><div><h3>Do roteiro ao recurso</h3><p>Como a conceitualização leva à escolha do recurso, e os dois cuidados nessa escolha.</p></div></li>
+      </ol>
+      <div style="margin-top:40px"><a class="btn" href="#comprar">Quero os dois guias, na ordem do caso</a></div>
     </div>
   </section>
 
@@ -222,12 +244,15 @@ footer{padding-block:32px;font-size:14px;color:var(--muted);text-align:center}
       <div class="narrow stack">
         <p class="eyebrow">Por dentro</p>
         <h2>Feito para consultar na véspera da sessão</h2>
-        <p class="lead">Em tópicos, direto ao ponto, com as referências da literatura ao longo do guia.</p>
+        <p class="lead">Em tópicos, direto ao ponto, com as referências da literatura ao longo dos dois guias.</p>
       </div>
       <div class="pages">
-        <figure><img src="img/pagina-04.jpg" alt="Página do guia: o ciclo da insegurança" width="720" height="1280" ><figcaption>01 · O ponto de partida</figcaption></figure>
-        <figure><img src="img/pagina-11.jpg" alt="Página do guia: o roteiro de entrevista" width="720" height="1280" ><figcaption>04 · O roteiro de entrevista</figcaption></figure>
-        <figure><img src="img/pagina-16.jpg" alt="Página do guia: o que você já pode ter em mãos ao final da primeira sessão com os pais" width="720" height="1280" ><figcaption>05 · Ao final da primeira sessão com os pais</figcaption></figure>
+        <figure><img src="img/pagina-04.jpg" alt="Página do guia: o ciclo da insegurança" width="720" height="1280" ><figcaption>Avaliação · 01 O ponto de partida</figcaption></figure>
+        <figure><img src="img/pagina-11.jpg" alt="Página do guia: o roteiro de entrevista" width="720" height="1280" ><figcaption>Avaliação · 04 O roteiro de entrevista</figcaption></figure>
+        <figure><img src="img/pagina-16.jpg" alt="Página do guia: o que você já pode ter em mãos ao final da primeira sessão com os pais" width="720" height="1280" ><figcaption>Avaliação · 05 Ao final da primeira sessão com os pais</figcaption></figure>
+        <figure><img src="img/conc-a.jpg" alt="Página do guia: o raciocínio clínico como GPS" width="720" height="1280" ><figcaption>Conceitualização · 03 O roteiro</figcaption></figure>
+        <figure><img src="img/conc-b.jpg" alt="Página do guia: começar pelo que a criança já tem" width="720" height="1280" ><figcaption>Conceitualização · 04 O que a criança já tem</figcaption></figure>
+        <figure><img src="img/conc-c.jpg" alt="Página do guia: o resumo e o plano em três frentes" width="720" height="1280" ><figcaption>Conceitualização · 06 Do roteiro ao recurso</figcaption></figure>
       </div>
     </div>
   </section>
@@ -247,8 +272,8 @@ footer{padding-block:32px;font-size:14px;color:var(--muted);text-align:center}
           <li>Você está começando a atender crianças e quer chegar à primeira sessão com um roteiro.</li>
         </ul>
         <div class="not">
-          <h3>O que este guia não é</h3>
-          <p>Não é uma lista de recursos prontos nem uma receita de bolo. É o que vem antes do recurso: um modo organizado de acessar as informações desde a primeira sessão, para o raciocínio clínico se apoiar no que foi registrado.</p>
+          <h3>O que estes guias não são</h3>
+          <p>Não são uma lista de recursos prontos nem uma receita de bolo. São o que vem antes do recurso: um modo organizado de acessar as informações desde a primeira sessão e de juntar tudo num raciocínio clínico que se apoia no que foi registrado.</p>
         </div>
       </div>
     </div>
@@ -261,7 +286,7 @@ footer{padding-block:32px;font-size:14px;color:var(--muted);text-align:center}
         <p class="eyebrow">Quem escreve</p>
         <h2>Maihana Fonseca</h2>
         <div class="creds"><span>Psicóloga · CRP&nbsp;17/2070</span><span>Mestrado e doutorado pela UFRN</span><span>Criadora da Formação Expand</span></div>
-        <p>Há mais de 10 anos estudo e atuo com Psicologia do Desenvolvimento e Terapia Cognitivo-Comportamental na infância. Meu trabalho é ajudar psicólogas a desenvolver um raciocínio clínico baseado em evidências e a ter mais segurança na prática. Este guia é o primeiro passo desse raciocínio: a avaliação inicial.</p>
+        <p>Há mais de 10 anos estudo e atuo com Psicologia do Desenvolvimento e Terapia Cognitivo-Comportamental na infância. Meu trabalho é ajudar psicólogas a desenvolver um raciocínio clínico baseado em evidências e a ter mais segurança na prática. Estes guias são os primeiros passos desse raciocínio: a avaliação inicial e a conceitualização do caso.</p>
       </div>
     </div>
   </section>
@@ -269,28 +294,28 @@ footer{padding-block:32px;font-size:14px;color:var(--muted);text-align:center}
   <section class="offer" id="comprar">
     <div class="wrap">
       <div class="narrow stack">
-        <p class="eyebrow">Garanta o seu</p>
-        <h2>Comece o&nbsp;próximo caso pela avaliação certa</h2>
+        <p class="eyebrow">Garanta os dois</p>
+        <h2>No próximo caso, tenha o&nbsp;caminho inteiro</h2>
       </div>
       <div class="ticket">
         <div class="ticket-body">
           <h3>O que você recebe</h3>
           <ul class="includes">
             <li><div><b>Guia Avaliação inicial na TCC na Infância</b><span>Dez capítulos, da primeira sessão com os cuidadores ao compartilhamento do raciocínio clínico.</span></div></li>
-            <li><div><b>Versão para celular</b><span>Para consultar entre um atendimento e outro.</span></div></li>
-            <li><div><b>Versão A4 para imprimir</b><span>Para levar o roteiro de entrevista para a sessão.</span></div></li>
+            <li><div><b>Guia Desvendando a conceitualização cognitiva na TCC com crianças</b><span>Seis capítulos, com o roteiro de raciocínio clínico item a item e o caminho até o recurso.</span></div></li>
+            <li><div><b>Versões para celular e A4</b><span>Os dois guias nos dois formatos: para consultar entre um atendimento e outro e para imprimir.</span></div></li>
             <li><div><b>Acesso imediato</b><span>Os arquivos ficam disponíveis na Hotmart logo depois da confirmação do pagamento.</span></div></li>
           </ul>
         </div>
         <div class="ticket-price">
-          <span class="when">Guia em PDF</span>
-          <div class="price"><small>R$</small>47</div>
-          <!-- Checkout Hotmart: produto 9115663, oferta bej64ols (R$ 47). O script de UTM no fim da página repassa as UTMs. -->
-          <a class="btn" href="https://pay.hotmart.com/B108737277T?off=bej64ols&amp;checkoutMode=10" data-checkout="https://pay.hotmart.com/B108737277T?off=bej64ols&amp;checkoutMode=10">Quero começar pela avaliação certa</a>
+          <span class="when">Dois guias em PDF</span>
+          <div class="price"><small>R$</small>87</div>
+          <!-- Checkout Hotmart: produto combo M109307629C. O script de UTM no fim da página repassa as UTMs. -->
+          <a class="btn" href="https://pay.hotmart.com/M109307629C?off=7g8bpj1o&amp;checkoutMode=10" data-checkout="https://pay.hotmart.com/M109307629C?off=7g8bpj1o&amp;checkoutMode=10">Quero o caminho inteiro do caso</a>
           <p>Pagamento pela Hotmart, à vista ou em até 12x no cartão.</p>
         </div>
       </div>
-      <p class="guarantee"><b>Garantia de 7&nbsp;dias.</b> Se o guia não fizer sentido para a sua prática, você pede o reembolso pela própria Hotmart em até 7&nbsp;dias depois da compra.</p>
+      <p class="guarantee"><b>Garantia de 7&nbsp;dias.</b> Se os guias não fizerem sentido para a sua prática, você pede o reembolso pela própria Hotmart em até 7&nbsp;dias depois da compra.</p>
     </div>
   </section>
 
@@ -300,24 +325,24 @@ footer{padding-block:32px;font-size:14px;color:var(--muted);text-align:center}
       <h2 style="margin-top:12px">Antes de comprar</h2>
       <div class="faq-list">
         <details>
-          <summary>Como recebo o guia?</summary>
-          <p>Depois da confirmação do pagamento, você recebe por e-mail o acesso à área da Hotmart, onde estão as duas versões do guia para baixar. No Pix e no cartão, a liberação é imediata.</p>
+          <summary>Como recebo os guias?</summary>
+          <p>Depois da confirmação do pagamento, você recebe por e-mail o acesso à área da Hotmart, onde estão os dois guias, cada um em duas versões, para baixar. No Pix e no cartão, a liberação é imediata.</p>
         </details>
         <details>
           <summary>Ainda não atendo crianças. Serve para mim?</summary>
-          <p>Serve. O guia mostra o que perguntar, o que observar e como organizar a avaliação antes mesmo do primeiro caso. Estudantes de psicologia também podem usar.</p>
+          <p>Serve. Os guias mostram o que perguntar, o que observar e como organizar o caso antes mesmo do primeiro atendimento. Estudantes de psicologia também podem usar.</p>
         </details>
         <details>
-          <summary>Atendo adultos há anos. O&nbsp;guia&nbsp;acrescenta?</summary>
-          <p>Acrescenta. Avaliar uma criança envolve os cuidadores, a escola e o desenvolvimento infantil, e isso muda a forma de conduzir a entrevista. O guia organiza essa diferença.</p>
+          <summary>Atendo adultos há anos. Os&nbsp;guias&nbsp;acrescentam?</summary>
+          <p>Acrescentam. Avaliar uma criança envolve os cuidadores, a escola e o desenvolvimento infantil, e isso muda a forma de conduzir a entrevista. Os guias organizam essa diferença.</p>
         </details>
         <details>
-          <summary>O guia traz recursos para usar na sessão?</summary>
-          <p>Traz os recursos indicados para a primeira sessão com a criança e o que observar com eles. Mas o foco é o raciocínio que vem antes do recurso, para você saber o que escolher e por quê.</p>
+          <summary>Os guias trazem recursos para usar na sessão?</summary>
+          <p>O guia de avaliação traz os recursos indicados para a primeira sessão com a criança e o que observar com eles. O de conceitualização mostra como chegar ao recurso a partir do caso. O foco dos dois é o raciocínio que vem antes do recurso, para você saber o que escolher e por quê.</p>
         </details>
         <details>
           <summary>Posso imprimir?</summary>
-          <p>Pode. Uma das versões é em A4, pensada para imprimir e levar para a sessão.</p>
+          <p>Pode. Os dois guias têm uma versão em A4, pensada para imprimir e levar para a sessão.</p>
         </details>
       </div>
     </div>
@@ -327,7 +352,7 @@ footer{padding-block:32px;font-size:14px;color:var(--muted);text-align:center}
     <div class="wrap">
       <div class="stack narrow">
         <h2>Antes de escolher o&nbsp;recurso, entenda a criança</h2>
-        <p class="lead">E entender a criança começa na avaliação inicial.</p>
+        <p class="lead">Entender a criança começa na avaliação inicial e ganha forma na conceitualização do caso.</p>
         <a class="btn" href="#comprar">Quero entender a criança primeiro</a>
       </div>
     </div>
